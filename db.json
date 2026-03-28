@@ -1,0 +1,11 @@
+{
+"courses": [
+  {
+"id": 1,
+ "title": "Javascript cơ bản",
+"duration": 10,
+"thumbnail": "https://example.com/javascript-co-ban.jpg",
+"category": "Javascript "
+}
+]
+}
